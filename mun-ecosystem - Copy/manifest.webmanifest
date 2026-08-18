@@ -1,0 +1,18 @@
+{
+  "name": "SciMUN Chamber",
+  "short_name": "SciMUN",
+  "description": "Live Model United Nations chamber — placards, motions, drafting, voting.",
+  "start_url": "./index.php",
+  "display": "standalone",
+  "background_color": "#07131c",
+  "theme_color": "#07131c",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
